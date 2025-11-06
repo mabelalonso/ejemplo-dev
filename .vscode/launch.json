@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Ejecutar script actual",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Python: Debug pytest archivo actual",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/tests", 
+            "args": ["-k", "${fileBasenameNoExtension}"],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}
